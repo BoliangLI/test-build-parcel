@@ -1,0 +1,1 @@
+{"name":"test-parcel","private":true,"source":"src/index.html","scripts":{"build":"parcel build"},"devDependencies":{"parcel":"^2"}}
